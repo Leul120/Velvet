@@ -7,6 +7,8 @@ from pathlib import Path
 
 from demo_photos import woman_photos_json
 
+import utils.transport
+import utils.session
 MEN = 24
 WOMEN = 60
 
